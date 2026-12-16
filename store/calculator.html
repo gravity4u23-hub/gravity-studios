@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Missed-Call Money Calculator — Local Visibility Co.</title>
+<!-- adopted-playbooks-2026-12-16: narrow lead magnet (Hormozi reveal-type). No tracking, math runs locally. -->
+<meta name="description" content="Two-minute calculator: what missed calls cost your shop each week, using your own numbers. Free, no email required.">
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#0b1220;color:#e8eef7}
+main{max-width:680px;margin:0 auto;padding:48px 20px}h1{font-size:2rem;line-height:1.15}
+.card{background:#131c30;border:1px solid #24304d;border-radius:14px;padding:22px;margin:18px 0}
+label{display:block;margin:14px 0 6px}input{width:100%;padding:12px;border-radius:8px;border:1px solid #24304d;background:#0b1220;color:#e8eef7;font-size:1.05rem;box-sizing:border-box}
+.btn{display:inline-block;background:#4ade80;color:#06240f;padding:14px 26px;border-radius:10px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.out{font-size:1.5rem;font-weight:700;color:#4ade80}.small{color:#9fb0c7;font-size:.92rem}</style>
+</head><body><main>
+<h1>What's a missed call costing your shop?</h1>
+<p>Your numbers, your math — nothing is sent anywhere. Most owners have never
+multiplied this out.</p>
+<div class="card">
+<label>Calls your shop gets per week <input id="calls" type="number" min="0" value="40"></label>
+<label>Share you miss (voicemail / no answer) % <input id="missed" type="number" min="0" max="100" value="25"></label>
+<label>Share of answered calls that become jobs % <input id="close" type="number" min="0" max="100" value="30"></label>
+<label>Average job value $ <input id="job" type="number" min="0" value="450"></label>
+<p><button class="btn" onclick="calc()">Show my leak</button></p>
+<p class="out" id="result" aria-live="polite"></p>
+<p class="small" id="detail"></p>
+</div>
+<div class="card"><h2>Now score the rest of the leaks</h2>
+<p>Missed calls are usually leak #1. Follow-up speed, reviews, and whether AI
+assistants even name your shop are leaks #2–4. The free 15-minute self-audit
+scores all of them; the $49 audit does it for you with a prioritized fix list.</p>
+<p><a class="btn" href="mailto:gravity4u23@gmail.com?subject=Free%20self-audit%20please">Send me the free self-audit</a></p>
+<p class="small">Or skip ahead: <a href="https://www.paypal.com/ncp/payment/WXJ9NDZH8V5AL" style="color:#4ade80">full AI Visibility Audit — $49</a>, report by email within 2 business days, refund if it doesn't show you something worth more than $49.</p>
+</div>
+<p class="small">Local Visibility Co. · David Burstein · gravity4u23@gmail.com. This calculator is an estimate from numbers you enter — measure your real missed-call rate for a week before deciding anything.</p>
+<script>
+function calc(){
+  var c=+document.getElementById('calls').value||0,
+      m=(+document.getElementById('missed').value||0)/100,
+      cl=(+document.getElementById('close').value||0)/100,
+      j=+document.getElementById('job').value||0;
+  var missedCalls=c*m, lostJobs=missedCalls*cl, weekly=lostJobs*j;
+  var fmt=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+  document.getElementById('result').textContent =
+    'About '+fmt(weekly)+' a week walking away ('+fmt(weekly*52)+' a year).';
+  document.getElementById('detail').textContent =
+    'That is '+missedCalls.toFixed(1)+' missed calls/week × '+Math.round(cl*100)+
+    '% close rate × '+fmt(j)+' average job. Even recovering 1 in 4 of those calls is '+
+    fmt(weekly/4)+'/week. Our missed-call pilot is $149 setup + $99/mo — compare it against your number, not ours.';
+}
+calc();
+</script>
+</main></body></html>

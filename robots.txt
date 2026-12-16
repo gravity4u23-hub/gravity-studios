@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gravity4u23-hub.github.io/gravity-studios/sitemap.xml
