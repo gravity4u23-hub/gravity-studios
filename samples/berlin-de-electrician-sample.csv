@@ -1,0 +1,11 @@
+score,name,trade,city_query,country,city,postcode,address,phone,website,opening_hours,lat,lon,matched_by,flags,source
+58,E. Erstling Elektroinstallationen,electrician,Berlin,DE,Berlin,10555,"36 Elberfelder Straße, Berlin, 10555",+49 30 392XXXX,,,52.52395,13.3364207,tag,no_website,openstreetmap_overpass
+58,Gaston Prüfer,electrician,Berlin,DE,,,142 Pfarrstraße,+4930559XXXX,,,52.5031741,13.4753032,tag,no_website,openstreetmap_overpass
+58,Axel Krause,electrician,Berlin,DE,Berlin,13088,"144 Berliner Allee, Berlin, 13088",+49309279XXXX,,,52.5511568,13.4643808,tag,no_website,openstreetmap_overpass
+58,Elektro-Werkstätte Paul Schulz,electrician,Berlin,DE,,,6 Fuldastraße,+49 30 613XXXX,,,52.4829935,13.4350181,tag,no_website,openstreetmap_overpass
+58,Schneidereit Elektro-Neon- Anlagen,electrician,Berlin,DE,,12103,"30 Friedrich-Wilhelm-Straße, 12103",+49 30 751XXXX,,,52.4588749,13.3782445,tag,no_website,openstreetmap_overpass
+58,Handwerksbetrieb der Elektroinnung,electrician,Berlin,DE,Berlin,12621,"94 Chemnitzer Straße, Berlin, 12621",+49 30 566XXXX,,,52.4975809,13.5775402,tag,no_website,openstreetmap_overpass
+56,Dipl.-Ing. Langhanke Grigorij (Elektro + Installationen + Dienste),electrician,Berlin,DE,,,,+49 30 811XXXX,,,52.4301447,13.2665392,tag,no_website,openstreetmap_overpass
+56,Mario Proplesch,electrician,Berlin,DE,,,,+49 492XXXX,,,52.569279,13.3627164,tag,no_website,openstreetmap_overpass
+46,Elektro-Krause,electrician,Berlin,DE,Berlin,12357,"86 Krokusstraße, Berlin, 12357",+49 30 6609XXXX,http://elektro-krause.berlin/,Mo-Fr 13:00-17:00,52.4210513,13.4937934,tag,,openstreetmap_overpass
+44,TCS concept,electrician,Berlin,DE,Berlin,10247,"50 Rigaer Straße, Berlin, 10247",+49 30 42010XXXX,http://www.tcs-concept.de/,,52.5152278,13.4709739,tag,,openstreetmap_overpass

@@ -1,0 +1,11 @@
+score,name,trade,city_query,country,city,postcode,address,phone,website,opening_hours,lat,lon,matched_by,flags,source
+58,elecworx,electrician,Melbourne,AU,,,81-83 Cavanagh Street,+61 417 032XXXX,,,-37.9581703,145.0661428,tag,no_website,openstreetmap_overpass
+55,Melbourne Electric Bicycles,electrician,Melbourne,AU,,,382 St Kilda Road,+61 3 9939 XXXX,,Mo-Sa 08:00-18:00,-37.8669986,144.9868785,name_regex,no_website;name_match_only_verify,openstreetmap_overpass
+42,Electrx,electrician,Melbourne,AU,,3012,"46-50 Buchanan Road, 3012",+61 447 139XXXX,https://electrx.com.au/,24/7,-37.8240993,144.8310666,tag,,openstreetmap_overpass
+42,ProGlow Electrics,electrician,Melbourne,AU,,3125,"11-15 Florence Street, 3125",+61 3 8759 XXXX,https://www.proglowelectrics.com.au/,Mo-Fr 08:00-16:00,-37.8579629,145.1120722,tag,,openstreetmap_overpass
+41,Haymans Electrical Ringwood,electrician,Melbourne,AU,,3134,"107-113 Heatherdale Road, 3134",+61 3 9874 XXXX,http://haymansringwood.com.au/,Mo-Fr 06:30-17:00,-37.8283557,145.2137414,name_regex,name_match_only_verify,openstreetmap_overpass
+40,Melbourne Energy Group,electrician,Melbourne,AU,,3175,"18 Federation Road, 3175",+61 3 8900 XXXX,https://www.melbourneenergygroup.com.au/,,-38.0080886,145.2006412,tag,,openstreetmap_overpass
+40,Melbourne Commercial Electricians,electrician,Melbourne,AU,,3207,"35 Network Drive, 3207",+61 3 9123 XXXX,https://commercialelectricianmelbourne.com/,,-37.8301507,144.9027019,tag,,openstreetmap_overpass
+40,Twin Electrics & Plumbing,electrician,Melbourne,AU,,3125,"1 Leslie Court, 3125",+61 3 9893 XXXX,https://twinelectrics.com.au/,,-37.8590453,145.1121102,tag,,openstreetmap_overpass
+40,Eco Choice Heating Cooling and Solar,electrician,Melbourne,AU,,,35-37 Murradoc Road,+61 3 5251 XXXX,https://ecochoiceheatcool.com.au,,-38.1728548,144.5748139,tag,,openstreetmap_overpass
+37,Middy's Electrical,electrician,Melbourne,AU,,,31 Princes Way,+61 3 5623 XXXX,https://www.middys.com.au/branch-locator/warragul,Mo-Fr 07:00-17:00,-38.1585038,145.9217221,name_regex,name_match_only_verify,openstreetmap_overpass

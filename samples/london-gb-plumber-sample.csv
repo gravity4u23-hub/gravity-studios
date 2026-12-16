@@ -1,0 +1,11 @@
+score,name,trade,city_query,country,city,postcode,address,phone,website,opening_hours,lat,lon,matched_by,flags,source
+62,City Spark,plumber,London,GB,London,E3 4SY,"94 Hamlets Way, London, E3 4SY",+44 20 7018 XXXX,,,51.5231968,-0.0334111,tag,no_website,openstreetmap_overpass
+60,Stevenson,plumber,London,GB,,,,+44 20 8462 XXXX,,,51.375103,-0.0111404,tag,no_website,openstreetmap_overpass
+57,B&B Plumbing & Heating Supplies,plumber,London,GB,London,SW18 4SX,"641 Garratt Lane, London, SW18 4SX",+44 20 8946 XXXX,,,51.4377952,-0.1865503,name_regex,no_website;name_match_only_verify,openstreetmap_overpass
+57,Graham Plumbers Merchant,plumber,London,GB,,,21 Mitre Way,+44 20 8960 XXXX,,,51.5241981,-0.231754,name_regex,no_website;name_match_only_verify,openstreetmap_overpass
+57,Plumbing Town,plumber,London,GB,London,W3 6QX,"82 High Street, London, W3 6QX",+44 20 8993 XXXX,,,51.5068405,-0.2680281,name_regex,no_website;name_match_only_verify,openstreetmap_overpass
+57,D&D Plumbing and Heating Ltd,plumber,London,GB,London,W3 8HR,"12 Gunnersbury Lane, London, W3 8HR",+44 20 8896 XXXX,,,51.5022197,-0.2817178,name_regex,no_website;name_match_only_verify,openstreetmap_overpass
+57,Denham Plumbing & Heating Supplies,plumber,London,GB,Uxbridge,UB9 5HB,"5 Broadway, Uxbridge, UB9 5HB",+441895 833XXXX,,,51.581487,-0.4992195,name_regex,no_website;name_match_only_verify,openstreetmap_overpass
+57,North London Plumbing & Heating Supplies,plumber,London,GB,London,N15 3QR,"296 West Green Road, London, N15 3QR",+44 20 8888 XXXX,,,51.5863404,-0.0905521,name_regex,no_website;name_match_only_verify,openstreetmap_overpass
+57,Local Plumbing & Heating Supplies,plumber,London,GB,Harrow,HA2 7SE,"52 Station Road, Harrow, HA2 7SE",+44 20 8863 XXXX,,,51.5852035,-0.361369,name_regex,no_website;name_match_only_verify,openstreetmap_overpass
+57,City Plumbing,plumber,London,GB,Sevenoaks,TN14 5DQ,"Unit A Crampton Road, Sevenoaks, TN14 5DQ",+44 1732 42XXXX,,,51.2909651,0.1925516,name_regex,no_website;name_match_only_verify,openstreetmap_overpass

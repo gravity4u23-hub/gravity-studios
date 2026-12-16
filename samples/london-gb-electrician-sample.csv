@@ -1,0 +1,11 @@
+score,name,trade,city_query,country,city,postcode,address,phone,website,opening_hours,lat,lon,matched_by,flags,source
+58,System Electrics Contracts,electrician,London,GB,London,SW14 8HR,"68–70 Mortlake High Street, London, SW14 8HR",+44 20 8878 XXXX,,,51.4696338,-0.2629488,tag,no_website,openstreetmap_overpass
+58,Henry Electrical Services,electrician,London,GB,London,N15 6RH,"Overbury Road, London, N15 6RH",+44 7949 77XXXX,,,51.5757983,-0.0866487,tag,no_website,openstreetmap_overpass
+56,onsite electrical services,electrician,London,GB,,,,+44 20 8422 XXXX,,,51.5860742,-0.3605496,tag,no_website,openstreetmap_overpass
+53,Electric Beach,electrician,London,GB,,,365 Fulham Road,+44 20 7351 XXXX,,,51.4855836,-0.1814319,name_regex,no_website;name_match_only_verify,openstreetmap_overpass
+53,D. Jansen. Electricals,electrician,London,GB,London,NW1 9EU,"65 Camden Road, London, NW1 9EU",+44 20 7482 XXXX,,,51.5423762,-0.1382197,name_regex,no_website;name_match_only_verify,openstreetmap_overpass
+53,Amax Electrical Ltd,electrician,London,GB,Southall,UB1 1NF,"251 The Broadway, Southall, UB1 1NF",+44 2085 71XXXX,,,51.5127401,-0.3884687,name_regex,no_website;name_match_only_verify,openstreetmap_overpass
+44,Connected Business Solutions,electrician,London,GB,London,SW20 8DR,"562 Kingston Road, London, SW20 8DR",+44 845 262 XXXX,http://connected-solutions.co.uk,,51.4099204,-0.2241377,tag,,openstreetmap_overpass
+44,Thomas Nagy Electrical Contractors,electrician,London,GB,London,W5 1UP,"Unit 3 West Gate, London, W5 1UP",+44 800 011 XXXX,http://thomasnagy.co.uk,,51.5315751,-0.2999144,tag,,openstreetmap_overpass
+42,Polarity Electrics Ltd,electrician,London,GB,Enfield,EN2 9DS,"13A Cattlegate Road Crews Hill, Enfield, EN2 9DS",+44 800 085 XXXX,https://polarityelectrics.co.uk/,24/7,51.6840009,-0.1056624,tag,,openstreetmap_overpass
+42,Electric Works London,electrician,London,GB,London,W10 6BN,"85 Barlby Road, London, W10 6BN",+44 207183XXXX,https://www.electricworkslondon.co.uk/,Mo-Fr 09:00-18:00,51.5237178,-0.2196493,tag,,openstreetmap_overpass

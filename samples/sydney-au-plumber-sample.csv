@@ -1,0 +1,11 @@
+score,name,trade,city_query,country,city,postcode,address,phone,website,opening_hours,lat,lon,matched_by,flags,source
+46,TPS Plumbing And Gas Services,plumber,Sydney,AU,,2560,"49 Figtree Crescent, 2560",+61 417 062XXXX,https://tpsplumbingandgas.com.au/,"Mo-Fr 07:00-16:00, Sa 08:00-16:00",-34.0879272,150.7796694,tag,,openstreetmap_overpass
+46,Sherlock Drains,plumber,Sydney,AU,,,26-28 Wallumatta Road,+61 480 013XXXX,https://sherlockdrains.com.au/,24/7,-34.0432737,151.1325994,tag,,openstreetmap_overpass
+46,The Plumbing Paramedics,plumber,Sydney,AU,,,593 Withers Road,+61 430 054XXXX,https://plumbingparamedics.com.au/,"Mo-Sa 06:00-20:00, Su 06:00-12:00",-33.6734856,150.9205295,tag,,openstreetmap_overpass
+46,All Hours Plumbing Aus Bossley Park,plumber,Sydney,AU,,,11 Forester Place,+61 425 008XXXX,https://allhoursplumbingaus.com.au/,24/7,-33.8642934,150.8723341,tag,,openstreetmap_overpass
+44,East Services Pty Ltd,plumber,Sydney,AU,,,Cudgegong Rd,+61 489 225XXXX,https://eastservices.com.au/,,-34.0752303,150.8339458,tag,,openstreetmap_overpass
+41,Reece Plumbing,plumber,Sydney,AU,,,98 Camp Street,+61 2 4782 XXXX,https://www.reece.com.au/,Mo-Fr 07:00-17:00; Sa 08:00-12:00,-33.7056,150.3063067,name_regex,name_match_only_verify,openstreetmap_overpass
+39,Plumbers Supplies Co-Op,plumber,Sydney,AU,,2018,"87-103 Epsom Road, 2018",+61 2 9699 XXXX,https://www.pscoop.com.au,,-33.9128936,151.2123367,name_regex,name_match_only_verify,openstreetmap_overpass
+39,Bear Plumbing Sydney,plumber,Sydney,AU,,,,+61 2 9417 XXXX,https://www.bearplumbing.com.au/,Mo-Fr 07:00-15:30,-33.7849298,151.1954044,name_regex,name_match_only_verify,openstreetmap_overpass
+37,Expert Plumbing Services,plumber,Sydney,AU,,,325 Concord Road,,,,-33.8478448,151.0897779,tag,no_phone;no_website,openstreetmap_overpass
+35,Watermatic Irrigation,plumber,Sydney,AU,,,,,,,-33.7005665,151.1010262,tag,no_phone;no_website,openstreetmap_overpass

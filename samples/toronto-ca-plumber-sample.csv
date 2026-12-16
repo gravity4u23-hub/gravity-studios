@@ -1,0 +1,11 @@
+score,name,trade,city_query,country,city,postcode,address,phone,website,opening_hours,lat,lon,matched_by,flags,source
+62,Pro Serv,plumber,Toronto,CA,,,5174 Dundas Street West,+1 416 236 XXXX,,,43.6428691,-79.5345019,tag,no_website,openstreetmap_overpass
+62,Prime Mechanical,plumber,Toronto,CA,,,938 Queen Street East,+1-416-466-XXXX,,,43.6609045,-79.3413734,tag,no_website,openstreetmap_overpass
+62,Anta Plumbing Inc.,plumber,Toronto,CA,Toronto,,"364 Munster Avenue, Toronto",+1 416231XXXX,,,43.6385255,-79.532312,tag,no_website,openstreetmap_overpass
+57,DanMac Plumbing & Drain Service,plumber,Toronto,CA,Toronto,,"33 Chauncey Avenue, Toronto",+1-416-237-XXXX,,,43.6370615,-79.524414,name_regex,no_website;name_match_only_verify,openstreetmap_overpass
+46,AquaLux Drain and Plumbing,plumber,Toronto,CA,Mississauga,L5A 3Z3,"380 Janene Court, Mississauga, L5A 3Z3",+1 416 951 XXXX,https://aqualuxdp.ca/,24/7,43.5958833,-79.6172021,tag,,openstreetmap_overpass
+46,Premium Plumbers,plumber,Toronto,CA,Woodbridge,L4H 2P5,"19 Hollywood Hill Circle, Woodbridge, L4H 2P5",+1-905-717-XXXX,https://premiumplumbers.ca/,Mo-Su 08:00-20:00,43.8372536,-79.5636351,tag,,openstreetmap_overpass
+46,John The Plumber,plumber,Toronto,CA,Toronto,M5T 2M1,"285 Augusta Avenue, Toronto, M5T 2M1",+1-647-689-XXXX,https://johntheplumber.ca/downtown-toronto/,Mo-Su 07:00-23:00,43.6560689,-79.402393,tag,,openstreetmap_overpass
+46,Cheap Plumber,plumber,Toronto,CA,Toronto,M5V 3X4,"80 John St, Suite 1904, Toronto, M5V 3X4",+1-416-951-XXXX,https://cheapplumber.ca,00:00-24:00 open,43.6772405,-79.4172885,tag,,openstreetmap_overpass
+46,Dr. Pipe Drain and Plumbing,plumber,Toronto,CA,Toronto,M2R 3E1,"9 Renoak Drive, Toronto, M2R 3E1",+1 416 663XXXX,https://drpipe.ca/,24/7,43.7861588,-79.4496211,tag,,openstreetmap_overpass
+46,Lisi Services,plumber,Toronto,CA,Vaughan,L4H 3H9,"111a Zenway Boulevard, Vaughan, L4H 3H9",+1 877-321-XXXX,https://www.lisiservices.com/,Mo-Fr 08:00-17:00,43.775748,-79.6287696,tag,,openstreetmap_overpass
