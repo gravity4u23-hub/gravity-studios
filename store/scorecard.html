@@ -4,7 +4,7 @@
 <meta name="description" content="Score your local business website on 15 AI and Google visibility checks in 2 minutes. Free, no email required."><meta property="og:type" content="website"><meta property="og:title" content="Free AI Visibility Scorecard — 15 checks for local businesses"><meta property="og:description" content="Score your local business website on 15 AI and Google visibility checks in 2 minutes. Free, no email required."><meta property="og:url" content="https://gravity4u23-hub.github.io/gravity-studios/store/scorecard.html">
 <style>body{font-family:system-ui,sans-serif;margin:0;background:#0b1220;color:#e8eef7}main{max-width:760px;margin:0 auto;padding:48px 20px}.card{background:#131c30;border:1px solid #24304d;border-radius:14px;padding:22px;margin:18px 0}.btn{display:inline-block;background:#4ade80;color:#06240f;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;margin:6px 6px 0 0}#score{font-size:2rem;font-weight:800}</style></head>
 <body><main><h1>Free AI Visibility Scorecard</h1>
-<p><strong>Short answer:</strong> tick every statement that is true for your website. Your score updates instantly — nothing is sent anywhere. These are the same 15 checks in our paid audit.</p>
+<p><strong>Short answer:</strong> tick every statement that is true for your website. Your score updates instantly — nothing is sent anywhere. These 15 website checks are part of the paid audit, which also scores your Google profile, reviews, citations, and what AI assistants actually say. Don't know an answer? Leave it unticked — your score will understate, not overstate.</p>
 <div class="card"><label style="display:block;margin:10px 0"><input type="checkbox" class="chk"> Your site loads over HTTPS (padlock in the browser)</label>
 <label style="display:block;margin:10px 0"><input type="checkbox" class="chk"> Your homepage title names your trade and city</label>
 <label style="display:block;margin:10px 0"><input type="checkbox" class="chk"> Your site has a meta description (the text under your link on Google)</label>
@@ -20,16 +20,16 @@
 <label style="display:block;margin:10px 0"><input type="checkbox" class="chk"> Real reviews or testimonials show on your homepage</label>
 <label style="display:block;margin:10px 0"><input type="checkbox" class="chk"> Your opening hours are published on the site</label>
 <label style="display:block;margin:10px 0"><input type="checkbox" class="chk"> Your site has an FAQ section answering price, timing and area</label><p id="score">Score: 0 / 100</p><p id="verdict">Tick the boxes that are true today.</p>
-<a class="btn" id="emailcta" href="mailto:gravity4u23@gmail.com?subject=My%20scorecard%20score">Email my score + website for the fix list</a>
-<a class="btn" href="https://www.paypal.com/ncp/payment/WXJ9NDZH8V5AL">Get the $49 audit — we run the real checks</a>
+<a class="btn" id="emailcta" href="mailto:gravity4u23@gmail.com?subject=My%20scorecard%20score">Email my score + website — tell me if the $49 audit is worth it</a>
+<a class="btn" href="https://gravityfour.gumroad.com/l/tyxzgv">Get the $49 audit — we run the real checks</a>
 <a class="btn" href="./">Back to store</a></div>
-<p>Honest note: this self-score is only as accurate as your answers. The paid audit checks your actual website code and files, then ranks the fixes. No rankings or revenue guarantees.</p>
+<p>Report by email within 3 business days of intake. Full refund if you email within 14 days of purchase and the audit hasn't arrived or doesn't cover your business.</p><p>See the report format first: <a href="sample-report.html" style="color:#4ade80">sample audit report (fictional shop)</a>.</p><p>Honest note: this self-score is only as accurate as your answers. The paid audit checks your actual website code and files, then ranks the fixes. No rankings or revenue guarantees.</p>
 <p>Local Visibility Co. · David Burstein · gravity4u23@gmail.com</p>
 <script>
 const boxes=[...document.querySelectorAll('.chk')];
 function upd(){const n=boxes.filter(b=>b.checked).length;const s=Math.round(n/15*100);
 document.getElementById('score').textContent='Score: '+s+' / 100 ('+n+'/15)';
-document.getElementById('verdict').textContent=s>=80?'Strong — monitoring keeps it that way.':s>=50?'Mid-pack — a few fixes can move you ahead of nearby competitors.':'AI assistants and Google are likely missing key facts about you — the fix list is where to start.';
+document.getElementById('verdict').textContent=n>=12?'12–15 ticked: strong website basics on these checks.':n>=8?'8–11 ticked: some website basics in place, some gaps on these checks.':'0–7 ticked: few of these website basics in place yet.';
 document.getElementById('emailcta').href='mailto:gravity4u23@gmail.com?subject='+encodeURIComponent('My scorecard score: '+s+'/100')+'&body='+encodeURIComponent('My website/business/city: ');}
 boxes.forEach(b=>b.addEventListener('change',upd));upd();
 </script></main></body></html>
