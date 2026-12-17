@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Review Rating Calculator — How Many 5-Star Reviews Do You Need? — Local Visibility Co.</title>
+<meta name="description" content="Free calculator: enter your current Google rating and review count to see exactly how many new 5-star reviews you need to reach 4.5, 4.7, 4.8 or 4.9.">
+<link rel="canonical" href="https://gravity4u23-hub.github.io/gravity-studios/tools/review-rating-calculator/">
+<meta property="og:type" content="website"><meta property="og:title" content="Google Review Rating Calculator — How Many 5-Star Reviews Do You Need?">
+<meta property="og:description" content="Free calculator: enter your current Google rating and review count to see exactly how many new 5-star reviews you need to reach 4.5, 4.7, 4.8 or 4.9."><meta property="og:url" content="https://gravity4u23-hub.github.io/gravity-studios/tools/review-rating-calculator/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Google Review Rating Calculator \u2014 How Many 5-Star Reviews Do You Need?", "url": "https://gravity4u23-hub.github.io/gravity-studios/tools/review-rating-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Local Visibility Co."}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many 5-star reviews do I need to raise my rating?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your current average and count: needed = (target \u00d7 count \u2212 average \u00d7 count) \u00f7 (5 \u2212 target), rounded up. The calculator above does it instantly."}}, {"@type": "Question", "name": "Can I reach a perfect 5.0 average?", "acceptedAnswer": {"@type": "Answer", "text": "Only if every review is 5 stars. With any lower review on record, 5.0 can be approached but never exactly reached; Google rounding may display 5.0 earlier."}}]}</script>
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#0b1220;color:#e8eef7;line-height:1.6}main{max-width:720px;margin:0 auto;padding:48px 20px}a{color:#4ade80}.card{background:#131c30;border:1px solid #24304d;border-radius:14px;padding:22px;margin:18px 0}label{display:block;margin:14px 0 6px}input{width:100%;padding:12px;border-radius:8px;border:1px solid #24304d;background:#0b1220;color:#e8eef7;font-size:1.05rem;box-sizing:border-box}.btn{display:inline-block;background:#4ade80;color:#06240f;padding:13px 24px;border-radius:10px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem;margin:6px 6px 6px 0}.out{font-size:1.4rem;font-weight:700;color:#4ade80}.small{color:#9fb0c7;font-size:.92rem}table{border-collapse:collapse}td,th{border:1px solid #24304d;padding:8px 14px;text-align:left}</style></head><body><main>
+<h1>How many 5-star reviews to raise your Google rating?</h1>
+<p>Exact math, not vibes. Averages move slowly once you have many reviews — this shows the real number before you set a goal.</p>
+<div class="card">
+<label>Current average rating (e.g. 4.2) <input id="avg" type="number" step="0.1" min="1" max="5" value="4.2"></label>
+<label>Current number of reviews <input id="count" type="number" min="0" value="48"></label>
+<label>Target average <input id="target" type="number" step="0.1" min="1" max="5" value="4.7"></label>
+<label>Assumed rating of each new review <input id="newr" type="number" step="0.5" min="1" max="5" value="5"></label>
+<p><button class="btn" onclick="calc()">Calculate</button></p>
+<p class="out" id="result" aria-live="polite"></p><p class="small" id="detail"></p>
+</div>
+<div class="card"><h2>How the math works</h2>
+<p>Needed reviews = (target × current count − current average × current count) ÷ (new rating − target), rounded up. If the target equals the new-review rating (e.g. target 5.0 with 5-star reviews) it can only be approached, never reached, unless every existing review is already 5 stars. Google also rounds the displayed average, so you may <em>display</em> the target slightly before the true average reaches it.</p>
+<p>Honest note: never buy reviews or gate unhappy customers away from reviewing — both violate Google policy and can get listings suspended. Ask every customer, make it one tap, and answer every review.</p></div>
+<div class="card"><h2>Get the reviews, honestly</h2>
+<p>The <a href="https://gravityfour.gumroad.com/l/blksl?utm_source=tools&utm_campaign=review-calc">Google Reviews Swipe File ($27, instant download)</a> has 60 ask/answer/recover scripts. Or run the <a href="../../store/scorecard.html">free 15-check scorecard</a> first.</p></div>
+<script>
+function needed(avg,count,target,newr){
+  if(count===0) return target<=newr?1:Infinity;
+  if(avg>=target) return 0;
+  if(newr<=target) return Infinity;
+  return Math.ceil((target*count-avg*count)/(newr-target)-1e-9);
+}
+function calc(){
+  var avg=+document.getElementById('avg').value,count=+document.getElementById('count').value,
+      target=+document.getElementById('target').value,newr=+document.getElementById('newr').value;
+  var n=needed(avg,count,target,newr),r=document.getElementById('result'),d=document.getElementById('detail');
+  if(!isFinite(n)){r.textContent='That target can\'t be reached with '+newr+'-star reviews alone.';d.textContent='Lower the target or assume higher-rated new reviews.';return;}
+  if(n===0){r.textContent='You\'re already at or above '+target.toFixed(1)+'.';d.textContent='Focus on keeping the average: ask every happy customer, answer every review.';return;}
+  r.textContent='You need '+n+' new '+newr+'-star review'+(n===1?'':'s')+' to reach '+target.toFixed(1)+'.';
+  var rows=[4.5,4.7,4.8,4.9].map(function(t){var m=needed(avg,count,t,newr);return '<tr><td>'+t.toFixed(1)+'</td><td>'+(isFinite(m)?m:'not reachable')+'</td></tr>';}).join('');
+  d.innerHTML='At '+newr+' stars each, from '+avg.toFixed(1)+' over '+count+' reviews:<table><tr><th>Target</th><th>New reviews needed</th></tr>'+rows+'</table>';
+}
+calc();
+</script>
+<nav class="small"><a href="https://gravity4u23-hub.github.io/gravity-studios/tools/">Free tools</a> · <a href="https://gravity4u23-hub.github.io/gravity-studios/store/scorecard.html">Free scorecard</a> · <a href="https://gravity4u23-hub.github.io/gravity-studios/store/calculator.html">Missed-call calculator</a> · <a href="https://gravity4u23-hub.github.io/gravity-studios/blog/">Articles</a> · <a href="https://gravity4u23-hub.github.io/gravity-studios/store/">Store</a></nav>
+</main></body></html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Pricing & Margin Calculator for Local Services — Local Visibility Co.</title>
+<meta name="description" content="Free calculator: price a job from materials, labor hours, and overhead at a true profit margin. Shows price, profit, and markup vs margin.">
+<link rel="canonical" href="https://gravity4u23-hub.github.io/gravity-studios/tools/pricing-margin-calculator/">
+<meta property="og:type" content="website"><meta property="og:title" content="Job Pricing & Margin Calculator for Local Services">
+<meta property="og:description" content="Free calculator: price a job from materials, labor hours, and overhead at a true profit margin. Shows price, profit, and markup vs margin."><meta property="og:url" content="https://gravity4u23-hub.github.io/gravity-studios/tools/pricing-margin-calculator/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Job Pricing & Margin Calculator for Local Services", "url": "https://gravity4u23-hub.github.io/gravity-studios/tools/pricing-margin-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Local Visibility Co."}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between markup and margin?", "acceptedAnswer": {"@type": "Answer", "text": "Markup is profit divided by cost; margin is profit divided by price. A 50% markup equals a 33% margin. Price = full cost \u00f7 (1 \u2212 margin)."}}, {"@type": "Question", "name": "What margin should a local service business target?", "acceptedAnswer": {"@type": "Answer", "text": "It varies by trade and overhead; many healthy shops price for 20\u201340% gross margin after overhead. Use your own costs in the calculator rather than a rule of thumb."}}]}</script>
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#0b1220;color:#e8eef7;line-height:1.6}main{max-width:720px;margin:0 auto;padding:48px 20px}a{color:#4ade80}.card{background:#131c30;border:1px solid #24304d;border-radius:14px;padding:22px;margin:18px 0}label{display:block;margin:14px 0 6px}input{width:100%;padding:12px;border-radius:8px;border:1px solid #24304d;background:#0b1220;color:#e8eef7;font-size:1.05rem;box-sizing:border-box}.btn{display:inline-block;background:#4ade80;color:#06240f;padding:13px 24px;border-radius:10px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem;margin:6px 6px 6px 0}.out{font-size:1.4rem;font-weight:700;color:#4ade80}.small{color:#9fb0c7;font-size:.92rem}table{border-collapse:collapse}td,th{border:1px solid #24304d;padding:8px 14px;text-align:left}</style></head><body><main>
+<h1>Price the job at a real margin</h1>
+<p>Markup is not margin. A 50% markup is only a 33% margin — this calculator prices from your true costs so the profit survives overhead.</p>
+<div class="card">
+<label>Materials &amp; parts cost $ <input id="mat" type="number" min="0" value="300"></label>
+<label>Labor hours <input id="hrs" type="number" min="0" step="0.5" value="4"></label>
+<label>Your labor cost per hour $ (wage + burden) <input id="rate" type="number" min="0" value="45"></label>
+<label>Overhead % of direct cost (truck, insurance, software, rent) <input id="oh" type="number" min="0" value="15"></label>
+<label>Target profit margin % of final price <input id="margin" type="number" min="0" max="95" value="30"></label>
+<p><button class="btn" onclick="calc()">Calculate price</button></p>
+<p class="out" id="result" aria-live="polite"></p><p class="small" id="detail"></p>
+</div>
+<div class="card"><h2>How the math works</h2>
+<p>Direct cost = materials + hours × labor rate. Full cost = direct cost × (1 + overhead%). Price = full cost ÷ (1 − margin%). Dividing by (1 − margin) is the step most shops skip: adding 30% on top of cost gives a 23% margin, not 30%.</p></div>
+<div class="card"><h2>Price every job this way</h2>
+<p>The <a href="https://gravityfour.gumroad.com/l/teegv?utm_source=tools&utm_campaign=pricing-calc">Pricing &amp; Profit Calculator workbook ($39, instant download)</a> adds discount guardrails and channel-fee comparison. Free first step: the <a href="../../store/scorecard.html">15-check scorecard</a>.</p></div>
+<script>
+function priceJob(mat,hrs,rate,oh,margin){
+  var direct=mat+hrs*rate, full=direct*(1+oh/100), price=full/(1-margin/100);
+  return {direct:direct,full:full,price:price,profit:price-full,markup:full>0?(price/full-1)*100:0};
+}
+function money(n){return '$'+n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,',');}
+function calc(){
+  var v=function(id){return +document.getElementById(id).value||0;};
+  var margin=v('margin'),r=document.getElementById('result'),d=document.getElementById('detail');
+  if(margin>=100){r.textContent='Margin must be under 100%.';d.textContent='';return;}
+  var p=priceJob(v('mat'),v('hrs'),v('rate'),v('oh'),margin);
+  r.textContent='Quote '+money(p.price)+' — profit '+money(p.profit)+' ('+margin+'% margin).';
+  d.textContent='Direct cost '+money(p.direct)+' · full cost with overhead '+money(p.full)+' · that is a '+p.markup.toFixed(1)+'% markup on full cost. If a customer asks for 10% off, you would keep '+money(p.price*0.9-p.full)+' profit.';
+}
+calc();
+</script>
+<nav class="small"><a href="https://gravity4u23-hub.github.io/gravity-studios/tools/">Free tools</a> · <a href="https://gravity4u23-hub.github.io/gravity-studios/store/scorecard.html">Free scorecard</a> · <a href="https://gravity4u23-hub.github.io/gravity-studios/store/calculator.html">Missed-call calculator</a> · <a href="https://gravity4u23-hub.github.io/gravity-studios/blog/">Articles</a> · <a href="https://gravity4u23-hub.github.io/gravity-studios/store/">Store</a></nav>
+</main></body></html>
