@@ -6,7 +6,20 @@
 - Missed-Call Pilot ($149 setup + $99/mo, first 10 shops): instant text-back when a call is missed.
 - Digital packs ($27-$49) and Ultimate Local Growth Bundle ($129) in the store.
 
+## Free tools (no login, no email required)
+- Tools hub: https://gravity4u23-hub.github.io/gravity-studios/tools/
+- Missed-Call Money Calculator: https://gravity4u23-hub.github.io/gravity-studios/local-visibility/calculator.html
+- AI Visibility Scorecard (15 checks): https://gravity4u23-hub.github.io/gravity-studios/store/scorecard.html
+- Review Rating Calculator: https://gravity4u23-hub.github.io/gravity-studios/tools/review-rating-calculator/
+- Pricing Margin Calculator: https://gravity4u23-hub.github.io/gravity-studios/tools/pricing-margin-calculator/
+
 ## Links
 - Store: https://gravity4u23-hub.github.io/gravity-studios/store/
 - Landing: https://gravity4u23-hub.github.io/gravity-studios/local-visibility/
+- Blog (EN/DE/ES/PT/FR): https://gravity4u23-hub.github.io/gravity-studios/blog/
+- Blog RSS feed: https://gravity4u23-hub.github.io/gravity-studios/feed.xml
+- City/trade guides: https://gravity4u23-hub.github.io/gravity-studios/guide/
+- Honest platform comparisons: https://gravity4u23-hub.github.io/gravity-studios/alternatives/review-platforms/
+- Free sample lead lists: https://gravity4u23-hub.github.io/gravity-studios/samples/
+- Sitemap: https://gravity4u23-hub.github.io/gravity-studios/sitemap.xml
 - Contact: gravity4u23@gmail.com (David Burstein)
